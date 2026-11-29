@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T14:14:51Z",
-  "job_count": 309,
+  "generated_at": "2026-11-29T14:18:46Z",
+  "job_count": 310,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -17,7 +17,7 @@
     {
       "company": "Databricks",
       "status": "ok",
-      "jobs": 218
+      "jobs": 219
     },
     {
       "company": "OpenAI",
