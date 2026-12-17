@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T16:00:13Z",
-  "job_count": 269,
+  "generated_at": "2026-12-17T11:43:33Z",
+  "job_count": 273,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -17,12 +17,12 @@
     {
       "company": "Databricks",
       "status": "ok",
-      "jobs": 176
+      "jobs": 178
     },
     {
       "company": "OpenAI",
       "status": "ok",
-      "jobs": 30
+      "jobs": 29
     },
     {
       "company": "Anthropic",
@@ -32,7 +32,7 @@
     {
       "company": "Celonis",
       "status": "ok",
-      "jobs": 22
+      "jobs": 26
     },
     {
       "company": "Google Cloud",
@@ -43,7 +43,7 @@
     {
       "company": "Salesforce",
       "status": "ok",
-      "jobs": 1
+      "jobs": 0
     },
     {
       "company": "NVIDIA",
