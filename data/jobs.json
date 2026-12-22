@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:02:59Z",
+  "generated_at": "2026-12-22T12:44:28Z",
   "count": 266,
   "jobs": [
     {
@@ -531,6 +531,39 @@
       }
     },
     {
+      "id": "Databricks:8857994002",
+      "source_id": "8857994002",
+      "company": "Databricks",
+      "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
+      "locations": [
+        "Dubai, United Arab Emirates"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002",
+      "posted_at": "2026-12-21T08:13:59-05:00",
+      "description_excerpt": "<p><strong>FEQ427R551</strong></p> <p><strong>Sr. Specialist Solutions Architect - Data Engineering &amp; Warehousing UAE</strong></p> <p>As a Data Engineering and Warehousing Specialist Solutions Architect (SSA), you will lead the advanced technical strategy for your customers — owning complex architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and archit",
+      "travel_percent": 30,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 73,
+        "breakdown": {
+          "role_blend": 30,
+          "travel": 20,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Databricks:8910988002",
       "source_id": "8910988002",
       "company": "Databricks",
@@ -861,39 +894,6 @@
       }
     },
     {
-      "id": "Databricks:8900134002",
-      "source_id": "8900134002",
-      "company": "Databricks",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "locations": [
-        "Denver, Colorado"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002",
-      "posted_at": "2026-12-21T03:55:12-05:00",
-      "description_excerpt": "<p data-renderer-start-pos=\"1648\">FEQ327R208</p> <p data-renderer-start-pos=\"1648\">While candidates in the listed location(s) in Colorado, are encouraged for this role, candidates in other locations will be considered.</p> <p>At Databricks, our customers challenge us with solving some of the world's toughest data problems. Our customers rely on our Solutions Architect team to understand the technologies that power ou",
-      "travel_percent": 30,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 65,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 20,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
       "id": "Databricks:8992199002",
       "source_id": "8992199002",
       "company": "Databricks",
@@ -1158,15 +1158,15 @@
       }
     },
     {
-      "id": "Databricks:8592938002",
-      "source_id": "8592938002",
+      "id": "Databricks:8592951002",
+      "source_id": "8592951002",
       "company": "Databricks",
       "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
       "locations": [
-        "Chicago, Illinois"
+        "Charlotte, North Carolina"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
       "posted_at": "2026-12-21T03:49:18-05:00",
       "description_excerpt": "<p>CSQ327R59</p> <p>As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives al",
       "travel_percent": 20,
@@ -1224,39 +1224,6 @@
       }
     },
     {
-      "id": "Databricks:8592928002",
-      "source_id": "8592928002",
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "locations": [
-        "Dallas, Texas"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
-      "posted_at": "2026-12-21T03:49:18-05:00",
-      "description_excerpt": "<p>CSQ327R59</p> <p>As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives al",
-      "travel_percent": 20,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 63,
-        "breakdown": {
-          "role_blend": 30,
-          "travel": 10,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
       "id": "Databricks:8592908002",
       "source_id": "8592908002",
       "company": "Databricks",
@@ -1290,6 +1257,39 @@
       }
     },
     {
+      "id": "Databricks:8592928002",
+      "source_id": "8592928002",
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "locations": [
+        "Dallas, Texas"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002",
+      "posted_at": "2026-12-21T03:49:18-05:00",
+      "description_excerpt": "<p>CSQ327R59</p> <p>As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives al",
+      "travel_percent": 20,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 63,
+        "breakdown": {
+          "role_blend": 30,
+          "travel": 10,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Databricks:8592937002",
       "source_id": "8592937002",
       "company": "Databricks",
@@ -1299,6 +1299,39 @@
       ],
       "remote": false,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002",
+      "posted_at": "2026-12-21T03:49:18-05:00",
+      "description_excerpt": "<p>CSQ327R59</p> <p>As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives al",
+      "travel_percent": 20,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 63,
+        "breakdown": {
+          "role_blend": 30,
+          "travel": 10,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8592938002",
+      "source_id": "8592938002",
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
+      "locations": [
+        "Chicago, Illinois"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002",
       "posted_at": "2026-12-21T03:49:18-05:00",
       "description_excerpt": "<p>CSQ327R59</p> <p>As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives al",
       "travel_percent": 20,
@@ -1389,39 +1422,6 @@
       }
     },
     {
-      "id": "Databricks:8592951002",
-      "source_id": "8592951002",
-      "company": "Databricks",
-      "title": "Sr. Forward Deployed Engineer (FDE) - Financial Services",
-      "locations": [
-        "Charlotte, North Carolina"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002",
-      "posted_at": "2026-12-21T03:49:18-05:00",
-      "description_excerpt": "<p>CSQ327R59</p> <p>As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic priorities and initiatives al",
-      "travel_percent": 20,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 63,
-        "breakdown": {
-          "role_blend": 30,
-          "travel": 10,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
       "id": "Databricks:8592952002",
       "source_id": "8592952002",
       "company": "Databricks",
@@ -1455,15 +1455,15 @@
       }
     },
     {
-      "id": "Databricks:8341313002",
-      "source_id": "8341313002",
+      "id": "Databricks:8494154002",
+      "source_id": "8494154002",
       "company": "Databricks",
       "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
       "locations": [
-        "New York City, New York"
+        "Boston, Massachusetts"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494154002",
       "posted_at": "2026-12-21T03:47:07-05:00",
       "description_excerpt": "<p data-pm-slice=\"1 1 []\">CSQ127R319</p> <p>As a Sr. Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic p",
       "travel_percent": 20,
@@ -1488,15 +1488,15 @@
       }
     },
     {
-      "id": "Databricks:8494154002",
-      "source_id": "8494154002",
+      "id": "Databricks:8341313002",
+      "source_id": "8341313002",
       "company": "Databricks",
       "title": "Sr. Forward Deployed Engineer (FDE) - Manufacturing",
       "locations": [
-        "Boston, Massachusetts"
+        "New York City, New York"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494154002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002",
       "posted_at": "2026-12-21T03:47:07-05:00",
       "description_excerpt": "<p data-pm-slice=\"1 1 []\">CSQ127R319</p> <p>As a Sr. Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data engineering, AI, and application development. We work cross-functionally to shape long-term strategic p",
       "travel_percent": 20,
@@ -1587,15 +1587,15 @@
       }
     },
     {
-      "id": "Databricks:8905967002",
-      "source_id": "8905967002",
+      "id": "Databricks:8885049002",
+      "source_id": "8885049002",
       "company": "Databricks",
       "title": "Senior Solutions Architect - Digital Natives",
       "locations": [
-        "Finland"
+        "Sweden"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
       "posted_at": "2026-12-21T04:23:56-05:00",
       "description_excerpt": "<p>(FEQ128R9)</p> <h3><strong>The role:</strong></h3> <p>At Databricks, our core values are at the heart of everything we do; a culture of proactivity and a customer-centric mindset guide us in creating a unified platform that makes Data Engineering, Data Science, Analytics &amp; GenAI accessible to everyone. We aim to inspire our customers to make informed decisions that push their business forward. We provide a use",
       "travel_percent": null,
@@ -1620,15 +1620,15 @@
       }
     },
     {
-      "id": "Databricks:8885049002",
-      "source_id": "8885049002",
+      "id": "Databricks:8905967002",
+      "source_id": "8905967002",
       "company": "Databricks",
       "title": "Senior Solutions Architect - Digital Natives",
       "locations": [
-        "Sweden"
+        "Finland"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
       "posted_at": "2026-12-21T04:23:56-05:00",
       "description_excerpt": "<p>(FEQ128R9)</p> <h3><strong>The role:</strong></h3> <p>At Databricks, our core values are at the heart of everything we do; a culture of proactivity and a customer-centric mindset guide us in creating a unified platform that makes Data Engineering, Data Science, Analytics &amp; GenAI accessible to everyone. We aim to inspire our customers to make informed decisions that push their business forward. We provide a use",
       "travel_percent": null,
@@ -1785,16 +1785,49 @@
       }
     },
     {
+      "id": "Anthropic:5345085008",
+      "source_id": "5345085008",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Healthcare & Life Sciences",
+      "locations": [
+        "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC"
+      ],
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+      "posted_at": "2026-12-21T16:10:49-05:00",
+      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "sponsored",
+      "visa_evidence": "However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas!",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 61,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 15,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Anthropic:5455627008",
       "source_id": "5455627008",
       "company": "Anthropic",
-      "title": "Applied AI Architect, Public Sector (Federal Civilan)",
+      "title": "Applied AI Architect, Public Sector (Federal Civilian)",
       "locations": [
         "New York City, NY; San Francisco, CA; Washington, DC"
       ],
       "remote": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
-      "posted_at": "2026-12-17T15:23:06-05:00",
+      "posted_at": "2026-12-21T13:25:16-05:00",
       "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
       "travel_percent": null,
       "compensation": null,
@@ -1829,6 +1862,39 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008",
       "posted_at": "2026-12-17T15:24:45-05:00",
       "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "sponsored",
+      "visa_evidence": "However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas!",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 61,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 15,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Anthropic:5515594008",
+      "source_id": "5515594008",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Public Sector (National Laboratories)",
+      "locations": [
+        "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC"
+      ],
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+      "posted_at": "2026-12-21T13:31:28-05:00",
+      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2>About the rol",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "sponsored",
@@ -2181,17 +2247,50 @@
       }
     },
     {
-      "id": "Anthropic:5482967008",
-      "source_id": "5482967008",
+      "id": "Anthropic:5502013008",
+      "source_id": "5502013008",
       "company": "Anthropic",
       "title": "Applied AI Architect, Industries",
       "locations": [
-        "Paris, France"
+        "London, UK"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
       "posted_at": "2026-12-10T15:06:58-05:00",
       "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "sponsored",
+      "visa_evidence": "However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas!",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 60,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 15,
+          "skill_seniority": 7,
+          "freshness_source": 4
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Anthropic:4461444008",
+      "source_id": "4461444008",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Industries",
+      "locations": [
+        "New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA"
+      ],
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4461444008",
+      "posted_at": "2026-12-10T15:06:58-05:00",
+      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><div> <h2><strong",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "sponsored",
@@ -2280,50 +2379,17 @@
       }
     },
     {
-      "id": "Anthropic:5502013008",
-      "source_id": "5502013008",
+      "id": "Anthropic:5482967008",
+      "source_id": "5482967008",
       "company": "Anthropic",
       "title": "Applied AI Architect, Industries",
       "locations": [
-        "London, UK"
+        "Paris, France"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
       "posted_at": "2026-12-10T15:06:58-05:00",
       "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "sponsored",
-      "visa_evidence": "However, some roles may require more time in our offices.</p> <p><strong data-stringify-type=\"bold\">Visa sponsorship:</strong>&nbsp;We do sponsor visas!",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 60,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 15,
-          "skill_seniority": 7,
-          "freshness_source": 4
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Anthropic:4461444008",
-      "source_id": "4461444008",
-      "company": "Anthropic",
-      "title": "Applied AI Architect, Industries",
-      "locations": [
-        "New York City, NY; San Francisco, CA | New York City, NY | Seattle, WA"
-      ],
-      "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4461444008",
-      "posted_at": "2026-12-10T15:06:58-05:00",
-      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><div> <h2><strong",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "sponsored",
@@ -2412,17 +2478,17 @@
       }
     },
     {
-      "id": "Anthropic:5472677008",
-      "source_id": "5472677008",
+      "id": "Anthropic:5426933008",
+      "source_id": "5426933008",
       "company": "Anthropic",
       "title": "Applied AI Architect, Partnerships",
       "locations": [
-        "Sydney, Australia"
+        "Munich, Germany"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
       "posted_at": "2026-12-10T15:06:58-05:00",
-      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p>&nbsp;</p><h2>",
+      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "sponsored",
@@ -2478,17 +2544,17 @@
       }
     },
     {
-      "id": "Anthropic:5426933008",
-      "source_id": "5426933008",
+      "id": "Anthropic:5472677008",
+      "source_id": "5472677008",
       "company": "Anthropic",
       "title": "Applied AI Architect, Partnerships",
       "locations": [
-        "Munich, Germany"
+        "Sydney, Australia"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
       "posted_at": "2026-12-10T15:06:58-05:00",
-      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
+      "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><p>&nbsp;</p><h2>",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "sponsored",
@@ -2577,15 +2643,15 @@
       }
     },
     {
-      "id": "Anthropic:5406982008",
-      "source_id": "5406982008",
+      "id": "Anthropic:5432573008",
+      "source_id": "5432573008",
       "company": "Anthropic",
       "title": "Applied AI Architect, Startups",
       "locations": [
-        "San Francisco, CA | New York City, NY"
+        "London, UK"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
       "posted_at": "2026-12-10T15:06:58-05:00",
       "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
       "travel_percent": null,
@@ -2610,15 +2676,15 @@
       }
     },
     {
-      "id": "Anthropic:5432573008",
-      "source_id": "5432573008",
+      "id": "Anthropic:5406982008",
+      "source_id": "5406982008",
       "company": "Anthropic",
       "title": "Applied AI Architect, Startups",
       "locations": [
-        "London, UK"
+        "San Francisco, CA | New York City, NY"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008",
       "posted_at": "2026-12-10T15:06:58-05:00",
       "description_excerpt": "<div class=\"content-intro\"><h2><strong>About Anthropic</strong></h2> <p>Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.</p></div><h2><strong>About",
       "travel_percent": null,
@@ -2808,16 +2874,16 @@
       }
     },
     {
-      "id": "Aircall:4384700009",
-      "source_id": "4384700009",
+      "id": "Aircall:4384697009",
+      "source_id": "4384697009",
       "company": "Aircall",
       "title": "Senior Forward Deployed Engineer – Key Accounts (AI Solutions)",
       "locations": [
-        "San Francisco Office"
+        "New York Office"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4384700009",
-      "posted_at": "2026-09-10T15:32:52-04:00",
+      "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4384697009",
+      "posted_at": "2026-09-17T12:01:50-04:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Aircall is a unicorn AI-powered communications platform transforming how teams win with customers.<br><br>For over a decade, we’ve believed voice builds the strongest business relationships. We bring voice, SMS, WhatsApp, and 250+ integrations together on one seamless workspace—so every customer conversation drives revenue, resolves issues faster, and builds trust. Our AI Voice Agents ha",
       "travel_percent": null,
       "compensation": null,
@@ -2841,16 +2907,16 @@
       }
     },
     {
-      "id": "Aircall:4384697009",
-      "source_id": "4384697009",
+      "id": "Aircall:4384700009",
+      "source_id": "4384700009",
       "company": "Aircall",
       "title": "Senior Forward Deployed Engineer – Key Accounts (AI Solutions)",
       "locations": [
-        "New York Office"
+        "San Francisco Office"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4384697009",
-      "posted_at": "2026-09-17T12:01:50-04:00",
+      "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4384700009",
+      "posted_at": "2026-09-10T15:32:52-04:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Aircall is a unicorn AI-powered communications platform transforming how teams win with customers.<br><br>For over a decade, we’ve believed voice builds the strongest business relationships. We bring voice, SMS, WhatsApp, and 250+ integrations together on one seamless workspace—so every customer conversation drives revenue, resolves issues faster, and builds trust. Our AI Voice Agents ha",
       "travel_percent": null,
       "compensation": null,
@@ -2940,6 +3006,39 @@
       }
     },
     {
+      "id": "Databricks:8980584002",
+      "source_id": "8980584002",
+      "company": "Databricks",
+      "title": "Sr. Solutions Architect",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002",
+      "posted_at": "2026-12-22T03:41:36-05:00",
+      "description_excerpt": "<p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adoption. You will own frontline customer relationships and work with your Account Executive to develop technical strategies that ",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 59,
+        "breakdown": {
+          "role_blend": 30,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Databricks:8893720002",
       "source_id": "8893720002",
       "company": "Databricks",
@@ -3006,17 +3105,17 @@
       }
     },
     {
-      "id": "Databricks:8783420002",
-      "source_id": "8783420002",
+      "id": "Databricks:8918565002",
+      "source_id": "8918565002",
       "company": "Databricks",
       "title": "Sr. Solutions Engineer",
       "locations": [
-        "Singapore"
+        "Chicago, Illinois; Remote - California; Remote - New York; United States"
       ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002",
-      "posted_at": "2026-12-21T03:56:26-05:00",
-      "description_excerpt": "<p data-renderer-start-pos=\"1648\">Req: FEQ427R137<br>Location: Singapore</p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adoption. You will o",
+      "remote": true,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
+      "posted_at": "2026-12-21T04:30:38-05:00",
+      "description_excerpt": "<h3><strong>Sr. Solutions Engineer&nbsp;</strong></h3> <p><strong>Req FEQ128R76</strong></p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adop",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -3039,17 +3138,50 @@
       }
     },
     {
-      "id": "Databricks:8925851002",
-      "source_id": "8925851002",
+      "id": "Databricks:8918561002",
+      "source_id": "8918561002",
       "company": "Databricks",
       "title": "Sr. Solutions Engineer",
       "locations": [
         "United States"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002",
-      "posted_at": "2026-12-21T04:33:00-05:00",
-      "description_excerpt": "<h3><strong>Sr. Solutions Engineer&nbsp;</strong></h3> <p><strong>Req FEQ128R78</strong></p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adop",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918561002",
+      "posted_at": "2026-12-21T04:29:56-05:00",
+      "description_excerpt": "<h1 class=\"wnfdnto wnfdntn _1ibi0s35e _1ibi0s36a\" data-pm-slice=\"1 1 []\">Senior Solutions Engineer&nbsp;</h1> <h2 class=\"wnfdnto wnfdntn _1ibi0s35e _1ibi0s36a\">About the role</h2> <p class=\"wnfdnt12 _1ibi0s3fd _1ibi0s3ce _1ibi0s3eg\">Req FEQ128R75</p> <p class=\"wnfdnt12 _1ibi0s3fd _1ibi0s3ce _1ibi0s3eg\">As a Senior Solutions Engineer, you will independently lead technical engagements that help customers solve data and",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 59,
+        "breakdown": {
+          "role_blend": 30,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8783420002",
+      "source_id": "8783420002",
+      "company": "Databricks",
+      "title": "Sr. Solutions Engineer",
+      "locations": [
+        "Singapore"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002",
+      "posted_at": "2026-12-21T03:56:26-05:00",
+      "description_excerpt": "<p data-renderer-start-pos=\"1648\">Req: FEQ427R137<br>Location: Singapore</p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adoption. You will o",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -3105,50 +3237,17 @@
       }
     },
     {
-      "id": "Databricks:8918565002",
-      "source_id": "8918565002",
-      "company": "Databricks",
-      "title": "Sr. Solutions Engineer",
-      "locations": [
-        "Chicago, Illinois; Remote - California; Remote - New York; United States"
-      ],
-      "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
-      "posted_at": "2026-12-21T04:30:38-05:00",
-      "description_excerpt": "<h3><strong>Sr. Solutions Engineer&nbsp;</strong></h3> <p><strong>Req FEQ128R76</strong></p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adop",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 59,
-        "breakdown": {
-          "role_blend": 30,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8918561002",
-      "source_id": "8918561002",
+      "id": "Databricks:8925851002",
+      "source_id": "8925851002",
       "company": "Databricks",
       "title": "Sr. Solutions Engineer",
       "locations": [
         "United States"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918561002",
-      "posted_at": "2026-12-21T04:29:56-05:00",
-      "description_excerpt": "<h1 class=\"wnfdnto wnfdntn _1ibi0s35e _1ibi0s36a\" data-pm-slice=\"1 1 []\">Senior Solutions Engineer&nbsp;</h1> <h2 class=\"wnfdnto wnfdntn _1ibi0s35e _1ibi0s36a\">About the role</h2> <p class=\"wnfdnt12 _1ibi0s3fd _1ibi0s3ce _1ibi0s3eg\">Req FEQ128R75</p> <p class=\"wnfdnt12 _1ibi0s3fd _1ibi0s3ce _1ibi0s3eg\">As a Senior Solutions Engineer, you will independently lead technical engagements that help customers solve data and",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002",
+      "posted_at": "2026-12-21T04:33:00-05:00",
+      "description_excerpt": "<h3><strong>Sr. Solutions Engineer&nbsp;</strong></h3> <p><strong>Req FEQ128R78</strong></p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adop",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -3336,15 +3435,15 @@
       }
     },
     {
-      "id": "Celonis:8173186003",
-      "source_id": "8173186003",
+      "id": "Celonis:8173230003",
+      "source_id": "8173230003",
       "company": "Celonis",
       "title": "Lead Deployment Engineer",
       "locations": [
-        "Raleigh, US, North Carolina"
+        "New York, US, New York"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8173186003?gh_jid=8173186003",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8173230003?gh_jid=8173230003",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners",
       "travel_percent": 50,
@@ -3369,15 +3468,15 @@
       }
     },
     {
-      "id": "Celonis:8173230003",
-      "source_id": "8173230003",
+      "id": "Celonis:8173186003",
+      "source_id": "8173186003",
       "company": "Celonis",
       "title": "Lead Deployment Engineer",
       "locations": [
-        "New York, US, New York"
+        "Raleigh, US, North Carolina"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8173230003?gh_jid=8173230003",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8173186003?gh_jid=8173186003",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners",
       "travel_percent": 50,
@@ -4590,72 +4689,6 @@
       }
     },
     {
-      "id": "Databricks:8783421002",
-      "source_id": "8783421002",
-      "company": "Databricks",
-      "title": "Solutions Architect",
-      "locations": [
-        "Singapore"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
-      "posted_at": "2026-12-21T03:56:26-05:00",
-      "description_excerpt": "<p data-renderer-start-pos=\"1648\">Req: FEQ427R137<br>Location: Singapore</p> <p><strong>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8885035002",
-      "source_id": "8885035002",
-      "company": "Databricks",
-      "title": "Solutions Architect",
-      "locations": [
-        "Zürich, Switzerland"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885035002",
-      "posted_at": "2026-12-21T04:23:19-05:00",
-      "description_excerpt": "<p>FEQ128R7</p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specia",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
       "id": "Databricks:8937340002",
       "source_id": "8937340002",
       "company": "Databricks",
@@ -4667,39 +4700,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002",
       "posted_at": "2026-12-21T06:40:33-05:00",
       "description_excerpt": "<p>FEQ427R272<br><br></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a techni",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8934786002",
-      "source_id": "8934786002",
-      "company": "Databricks",
-      "title": "Solutions Architect",
-      "locations": [
-        "Stockholm, Sweden"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934786002",
-      "posted_at": "2026-12-21T04:37:44-05:00",
-      "description_excerpt": "<h4><strong>FEQ128R96 / </strong><strong>Stockholm-based</strong><strong><br><br></strong></h4> <p><strong>The Role</strong><strong><br></strong><strong><br></strong>As a Solutions Architect, you will lead the technical strategy for your customers - owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expert",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -4755,17 +4755,50 @@
       }
     },
     {
-      "id": "Databricks:8937362002",
-      "source_id": "8937362002",
+      "id": "Databricks:8885035002",
+      "source_id": "8885035002",
       "company": "Databricks",
       "title": "Solutions Architect",
       "locations": [
-        "Remote - Denmark"
+        "Zürich, Switzerland"
       ],
-      "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002",
-      "posted_at": "2026-12-21T04:38:44-05:00",
-      "description_excerpt": "<p>(FEQ128R107)<strong><br><br>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers - owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. ",
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885035002",
+      "posted_at": "2026-12-21T04:23:19-05:00",
+      "description_excerpt": "<p>FEQ128R7</p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are developing a technical specia",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 51,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8934786002",
+      "source_id": "8934786002",
+      "company": "Databricks",
+      "title": "Solutions Architect",
+      "locations": [
+        "Stockholm, Sweden"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934786002",
+      "posted_at": "2026-12-21T04:37:44-05:00",
+      "description_excerpt": "<h4><strong>FEQ128R96 / </strong><strong>Stockholm-based</strong><strong><br><br></strong></h4> <p><strong>The Role</strong><strong><br></strong><strong><br></strong>As a Solutions Architect, you will lead the technical strategy for your customers - owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expert",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -4821,6 +4854,39 @@
       }
     },
     {
+      "id": "Databricks:8783421002",
+      "source_id": "8783421002",
+      "company": "Databricks",
+      "title": "Solutions Architect",
+      "locations": [
+        "Singapore"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
+      "posted_at": "2026-12-21T03:56:26-05:00",
+      "description_excerpt": "<p data-renderer-start-pos=\"1648\">Req: FEQ427R137<br>Location: Singapore</p> <p><strong>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 51,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Databricks:8608603002",
       "source_id": "8608603002",
       "company": "Databricks",
@@ -4832,6 +4898,39 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
       "posted_at": "2026-12-21T03:56:49-05:00",
       "description_excerpt": "<p data-renderer-start-pos=\"4616\">FEQ427R153</p> <p data-renderer-start-pos=\"4616\">At Databricks, our core principles are at the heart of everything we do; creating a culture of proactiveness and a customer-centric mindset guides us to create a unified platform that makes data science and analytics accessible to everyone. We aim to inspire our customers to make informed decisions that push their business forward. We ",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 51,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8937362002",
+      "source_id": "8937362002",
+      "company": "Databricks",
+      "title": "Solutions Architect",
+      "locations": [
+        "Remote - Denmark"
+      ],
+      "remote": true,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002",
+      "posted_at": "2026-12-21T04:38:44-05:00",
+      "description_excerpt": "<p>(FEQ128R107)<strong><br><br>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers - owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. ",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -4953,15 +5052,15 @@
       }
     },
     {
-      "id": "Databricks:8909208002",
-      "source_id": "8909208002",
+      "id": "Databricks:8970734002",
+      "source_id": "8970734002",
       "company": "Databricks",
       "title": "Solutions Architect - Agencies ",
       "locations": [
-        "Northeast - United States"
+        "New York City, New York"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002",
       "posted_at": "2026-12-21T04:28:38-05:00",
       "description_excerpt": "<p>FEQ128R73<br><br>As a Solutions Architect, you will lead the technical strategy for your customers in the Ad Agencies space — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are dev",
       "travel_percent": null,
@@ -4986,15 +5085,15 @@
       }
     },
     {
-      "id": "Databricks:8970734002",
-      "source_id": "8970734002",
+      "id": "Databricks:8909208002",
+      "source_id": "8909208002",
       "company": "Databricks",
       "title": "Solutions Architect - Agencies ",
       "locations": [
-        "New York City, New York"
+        "Northeast - United States"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002",
       "posted_at": "2026-12-21T04:28:38-05:00",
       "description_excerpt": "<p>FEQ128R73<br><br>As a Solutions Architect, you will lead the technical strategy for your customers in the Ad Agencies space — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers’ data and AI strategy. You are dev",
       "travel_percent": null,
@@ -5217,39 +5316,6 @@
       }
     },
     {
-      "id": "Databricks:8569633002",
-      "source_id": "8569633002",
-      "company": "Databricks",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "locations": [
-        "Remote - Colorado"
-      ],
-      "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002",
-      "posted_at": "2026-12-21T03:55:12-05:00",
-      "description_excerpt": "<p data-renderer-start-pos=\"1648\">FEQ327R208<br><br></p> <p data-pm-slice=\"1 1 []\"><strong>Location Requirement:</strong> This is a remote position, but candidates must currently <strong>reside in Colorado</strong>. We are only considering applicants who are based in Colorado for this opportunity.</p> <p>At Databricks, our customers challenge us with solving some of the world's toughest data problems. Our customers r",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
       "id": "Databricks:8780675002",
       "source_id": "8780675002",
       "company": "Databricks",
@@ -5391,7 +5457,7 @@
       ],
       "remote": false,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8917711002",
-      "posted_at": "2026-12-21T04:30:15-05:00",
+      "posted_at": "2026-12-21T10:27:15-05:00",
       "description_excerpt": "<p>FEQ128R103</p> <p>Look at all the apps you have on your mobile. Many of these are built by customers that are within our Digital Natives and Startup patch and are using Databricks to support their business.</p> <p>We aim to inspire our customers to make informed decisions that push their business forward. We provide a user-friendly and intuitive platform that makes it easy to turn insights into action and foster a",
       "travel_percent": null,
       "compensation": null,
@@ -5679,6 +5745,39 @@
       }
     },
     {
+      "id": "Databricks:8976028002",
+      "source_id": "8976028002",
+      "company": "Databricks",
+      "title": "Solutions Architect UAE",
+      "locations": [
+        "Dubai, United Arab Emirates"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002",
+      "posted_at": "2026-12-21T08:14:33-05:00",
+      "description_excerpt": "<p><strong>FEQ427R263</strong></p> <p><strong>Solutions Architect UAE</strong></p> <p><strong>The Role</strong></p> <p>As a Solutions Architect, you will lead the technical strategy for your customers — owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databri",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 51,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Databricks:8932117002",
       "source_id": "8932117002",
       "company": "Databricks",
@@ -5943,50 +6042,17 @@
       }
     },
     {
-      "id": "Databricks:8753679002",
-      "source_id": "8753679002",
+      "id": "Databricks:8789428002",
+      "source_id": "8789428002",
       "company": "Databricks",
       "title": "Sr. Solutions Architect",
       "locations": [
-        "Sydney, Australia"
+        "Singapore"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002",
-      "posted_at": "2026-12-21T04:05:47-05:00",
-      "description_excerpt": "<p><strong><span data-sheets-root=\"1\">FEQ427R444</span></strong></p> <p><strong>Location: Sydney</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8720995002",
-      "source_id": "8720995002",
-      "company": "Databricks",
-      "title": "Sr. Solutions Architect",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002",
-      "posted_at": "2026-12-21T04:03:57-05:00",
-      "description_excerpt": "<p>FEQ327R413</p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical specialization that makes you a force multiplier across your team an",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
+      "posted_at": "2026-12-21T03:57:38-05:00",
+      "description_excerpt": "<p>FEQ427R338</p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical specialization that makes you a for",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -6018,41 +6084,8 @@
       ],
       "remote": false,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959562002",
-      "posted_at": "2026-12-21T04:05:47-05:00",
+      "posted_at": "2026-12-21T20:07:38-05:00",
       "description_excerpt": "<p><strong>FEQ427R444</strong></p> <p><strong>Location: Melbourne</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical special",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8789428002",
-      "source_id": "8789428002",
-      "company": "Databricks",
-      "title": "Sr. Solutions Architect",
-      "locations": [
-        "Singapore"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
-      "posted_at": "2026-12-21T03:57:38-05:00",
-      "description_excerpt": "<p>FEQ427R338</p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical specialization that makes you a for",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -6108,6 +6141,72 @@
       }
     },
     {
+      "id": "Databricks:8720995002",
+      "source_id": "8720995002",
+      "company": "Databricks",
+      "title": "Sr. Solutions Architect",
+      "locations": [
+        "Munich, Germany"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002",
+      "posted_at": "2026-12-21T04:03:57-05:00",
+      "description_excerpt": "<p>FEQ327R413</p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical specialization that makes you a force multiplier across your team an",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 51,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8753679002",
+      "source_id": "8753679002",
+      "company": "Databricks",
+      "title": "Sr. Solutions Architect",
+      "locations": [
+        "Sydney, Australia"
+      ],
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002",
+      "posted_at": "2026-12-21T20:07:38-05:00",
+      "description_excerpt": "<p><strong><span data-sheets-root=\"1\">FEQ427R444</span></strong></p> <p><strong>Location: Sydney</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 51,
+        "breakdown": {
+          "role_blend": 22,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 7,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
       "id": "Databricks:8926307002",
       "source_id": "8926307002",
       "company": "Databricks",
@@ -6117,7 +6216,7 @@
       ],
       "remote": false,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926307002",
-      "posted_at": "2026-12-21T04:05:47-05:00",
+      "posted_at": "2026-12-21T20:07:38-05:00",
       "description_excerpt": "<p><strong><span data-sheets-root=\"1\">FEQ427R444</span></strong></p> <p><strong>Location: Sydney or Melbourne</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared y",
       "travel_percent": null,
       "compensation": null,
@@ -6249,41 +6348,8 @@
       ],
       "remote": false,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567961002",
-      "posted_at": "2026-12-21T03:52:49-05:00",
+      "posted_at": "2026-12-21T18:38:16-05:00",
       "description_excerpt": "<p>FEQ427R216<strong><br></strong></p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical specialization",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8948988002",
-      "source_id": "8948988002",
-      "company": "Databricks",
-      "title": "Sr. Solutions Architect - Financial Services (Strategic Banking)",
-      "locations": [
-        "Massachusetts; New Jersey; New York; North Carolina; Pennsylvania"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948988002",
-      "posted_at": "2026-12-21T04:40:15-05:00",
-      "description_excerpt": "<p>FEQ128R228</p> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technical specialization that makes you a for",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -6414,7 +6480,7 @@
       ],
       "remote": true,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002",
-      "posted_at": "2026-12-21T04:23:59-05:00",
+      "posted_at": "2026-12-21T19:23:35-05:00",
       "description_excerpt": "<h3><strong>Sr. Solutions Architect (L6)</strong></h3> <p><strong>The Role</strong></p> <p>As a Sr. Solutions Architect, you are an expert-level technical leader responsible for the organization's most complex customer engagements. You drive consumption strategy, own executive-level relationships, and serve as the definitive technical authority for your accounts. You have declared your archetype—a recognized technica",
       "travel_percent": null,
       "compensation": null,
@@ -6630,39 +6696,6 @@
           "visa": 5,
           "skill_seniority": 7,
           "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Salesforce:/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270",
-      "source_id": "/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270",
-      "company": "Salesforce",
-      "title": "Forward Deployed Engineer Senior",
-      "locations": [
-        "California - San Francisco"
-      ],
-      "remote": false,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270",
-      "posted_at": null,
-      "description_excerpt": "",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "workday",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 51,
-        "breakdown": {
-          "role_blend": 22,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 10,
-          "freshness_source": 2
         },
         "hard_reject": false,
         "compensation_status": "needs_validation"
@@ -6994,6 +7027,39 @@
           "visa": 5,
           "skill_seniority": 7,
           "freshness_source": 3
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Celonis:8037507003",
+      "source_id": "8037507003",
+      "company": "Celonis",
+      "title": "Lead Deployment Engineer - SC Clearance",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8037507003?gh_jid=8037507003",
+      "posted_at": "2026-12-21T13:03:20-05:00",
+      "description_excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners",
+      "travel_percent": 50,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 48,
+        "breakdown": {
+          "role_blend": 12,
+          "travel": 10,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 10,
+          "freshness_source": 5
         },
         "hard_reject": false,
         "compensation_status": "needs_validation"
@@ -7372,7 +7438,7 @@
       ],
       "remote": false,
       "url": "https://job-boards.greenhouse.io/celonis/jobs/8204700003?gh_jid=8204700003",
-      "posted_at": "2026-12-15T05:56:24-05:00",
+      "posted_at": "2026-12-21T12:40:03-05:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners",
       "travel_percent": null,
       "compensation": null,
@@ -7495,83 +7561,17 @@
       }
     },
     {
-      "id": "Databricks:8892968002",
-      "source_id": "8892968002",
+      "id": "Databricks:8403943002",
+      "source_id": "8403943002",
       "company": "Databricks",
       "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
       "locations": [
-        "Remote - Sweden"
+        "Remote - United Kingdom"
       ],
       "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
       "posted_at": "2026-12-21T03:47:42-05:00",
-      "description_excerpt": "<p><strong>REQ ID: FEQ227R147</strong></p> <p><strong>Location: Sweden (Remote/Hybrid) - will require travel across Europe</strong></p> <p><strong>Recruiter: Dina Hussain</strong></p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, most",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 44,
-        "breakdown": {
-          "role_blend": 12,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 10,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8892970002",
-      "source_id": "8892970002",
-      "company": "Databricks",
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "locations": [
-        "Remote - France"
-      ],
-      "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-      "posted_at": "2026-12-21T03:47:42-05:00",
-      "description_excerpt": "<p><strong>REQ ID: FEQ227R147</strong></p> <p><strong>Location: France (Remote/Hybrid) - will require travel across Europe</strong></p> <p><strong>Recruiter: Dina Hussain</strong></p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, most",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 44,
-        "breakdown": {
-          "role_blend": 12,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 10,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Databricks:8892971002",
-      "source_id": "8892971002",
-      "company": "Databricks",
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "locations": [
-        "Remote - Germany"
-      ],
-      "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-      "posted_at": "2026-12-21T03:47:42-05:00",
-      "description_excerpt": "<p><strong>REQ ID: FEQ227R147</strong></p> <p><strong>Location: Germany (Remote/Hybrid) - will require travel across Europe</strong></p> <p><strong>Recruiter: Dina Hussain</strong></p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, mos",
+      "description_excerpt": "<p><strong>REQ ID:</strong> FEQ227R147</p> <p><strong>Location:</strong> United Kingdom (Remote/Hybrid — London or UK-based)</p> <p><strong>Recruiter:</strong> Dina Hussain</p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, most techni",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -7627,17 +7627,83 @@
       }
     },
     {
-      "id": "Databricks:8403943002",
-      "source_id": "8403943002",
+      "id": "Databricks:8892970002",
+      "source_id": "8892970002",
       "company": "Databricks",
       "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
       "locations": [
-        "Remote - United Kingdom"
+        "Remote - France"
       ],
       "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
       "posted_at": "2026-12-21T03:47:42-05:00",
-      "description_excerpt": "<p><strong>REQ ID:</strong> FEQ227R147</p> <p><strong>Location:</strong> United Kingdom (Remote/Hybrid — London or UK-based)</p> <p><strong>Recruiter:</strong> Dina Hussain</p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, most techni",
+      "description_excerpt": "<p><strong>REQ ID: FEQ227R147</strong></p> <p><strong>Location: France (Remote/Hybrid) - will require travel across Europe</strong></p> <p><strong>Recruiter: Dina Hussain</strong></p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, most",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 44,
+        "breakdown": {
+          "role_blend": 12,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 10,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8892968002",
+      "source_id": "8892968002",
+      "company": "Databricks",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "locations": [
+        "Remote - Sweden"
+      ],
+      "remote": true,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+      "posted_at": "2026-12-21T03:47:42-05:00",
+      "description_excerpt": "<p><strong>REQ ID: FEQ227R147</strong></p> <p><strong>Location: Sweden (Remote/Hybrid) - will require travel across Europe</strong></p> <p><strong>Recruiter: Dina Hussain</strong></p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, most",
+      "travel_percent": null,
+      "compensation": null,
+      "visa_status": "unknown",
+      "visa_evidence": "No explicit visa language found in the official listing.",
+      "source": "greenhouse",
+      "source_status": "official",
+      "stale": false,
+      "score": {
+        "total": 44,
+        "breakdown": {
+          "role_blend": 12,
+          "travel": 6,
+          "compensation": 6,
+          "visa": 5,
+          "skill_seniority": 10,
+          "freshness_source": 5
+        },
+        "hard_reject": false,
+        "compensation_status": "needs_validation"
+      }
+    },
+    {
+      "id": "Databricks:8892971002",
+      "source_id": "8892971002",
+      "company": "Databricks",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "locations": [
+        "Remote - Germany"
+      ],
+      "remote": true,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+      "posted_at": "2026-12-21T03:47:42-05:00",
+      "description_excerpt": "<p><strong>REQ ID: FEQ227R147</strong></p> <p><strong>Location: Germany (Remote/Hybrid) - will require travel across Europe</strong></p> <p><strong>Recruiter: Dina Hussain</strong></p> <h2><strong>About the Role</strong></h2> <p>We are looking for a Lead Solution Architect focused on Generative AI to support our <strong>EMEA Emerging Digital Natives and Startups </strong>business unit — one of the fastest-moving, mos",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -7990,15 +8056,15 @@
       }
     },
     {
-      "id": "Celonis:7784638003",
-      "source_id": "7784638003",
+      "id": "Celonis:8037511003",
+      "source_id": "8037511003",
       "company": "Celonis",
       "title": "Senior Solutions Architect",
       "locations": [
-        "London, United Kingdom"
+        "Munich, Germany"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/7784638003?gh_jid=7784638003",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/8037511003?gh_jid=8037511003",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners",
       "travel_percent": null,
@@ -8023,15 +8089,15 @@
       }
     },
     {
-      "id": "Celonis:8037511003",
-      "source_id": "8037511003",
+      "id": "Celonis:7784638003",
+      "source_id": "7784638003",
       "company": "Celonis",
       "title": "Senior Solutions Architect",
       "locations": [
-        "Munich, Germany"
+        "London, United Kingdom"
       ],
       "remote": false,
-      "url": "https://job-boards.greenhouse.io/celonis/jobs/8037511003?gh_jid=8037511003",
+      "url": "https://job-boards.greenhouse.io/celonis/jobs/7784638003?gh_jid=7784638003",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "description_excerpt": "<div class=\"content-intro\"><p>Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners",
       "travel_percent": null,
@@ -8122,39 +8188,6 @@
       }
     },
     {
-      "id": "Databricks:8717334002",
-      "source_id": "8717334002",
-      "company": "Databricks",
-      "title": "Solutions Architect - Digital Native ",
-      "locations": [
-        "Northeast - United States"
-      ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8717334002",
-      "posted_at": "2026-12-21T04:03:53-05:00",
-      "description_excerpt": "<p data-renderer-start-pos=\"1648\">REQ ID - FEQ427R398</p> <p data-renderer-start-pos=\"1648\">While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered.&nbsp;<strong data-stringify-type=\"bold\">#LI-REMOTE</strong></p> <p data-renderer-start-pos=\"1800\">As a Solutions Architect on the <span id=\"9256c0e788bc4caf062c850f2d0f7bcf\" class=\"editor-module-hl-yellow-",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "greenhouse",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 41,
-        "breakdown": {
-          "role_blend": 12,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 5
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
       "id": "Databricks:8771056002",
       "source_id": "8771056002",
       "company": "Databricks",
@@ -8164,7 +8197,7 @@
       ],
       "remote": false,
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8771056002",
-      "posted_at": "2026-12-21T04:06:23-05:00",
+      "posted_at": "2026-12-21T20:52:39-05:00",
       "description_excerpt": "<p>Location:&nbsp; Toronto, ON</p> <p>REQ ID - FEQ427R15</p> <p>We are looking for pre-sales professionals who have a successful track record helping large enterprises become more data-driven. Working with the Enterprise Account Executive (AE), the Solutions Architect (SA) defines and directs the technical strategy for our largest and most important accounts, leading to more widespread use of our products and wider a",
       "travel_percent": null,
       "compensation": null,
@@ -8188,15 +8221,15 @@
       }
     },
     {
-      "id": "Databricks:8502991002",
-      "source_id": "8502991002",
+      "id": "Databricks:8951419002",
+      "source_id": "8951419002",
       "company": "Databricks",
       "title": "Solutions Architect - Games ",
       "locations": [
-        "West Coast - United States"
+        "Washington"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002",
       "posted_at": "2026-12-21T03:51:05-05:00",
       "description_excerpt": "<p>FEQ227R170</p> <p data-pm-slice=\"1 1 []\"><strong>IMPORTANT – PLEASE READ BEFORE APPLYING</strong></p> <p>This role requires prior professional experience in the gaming industry. At this time, we are only considering candidates with demonstrated experience in Games/Gaming. Applications without relevant gaming industry experience will not be considered.</p> <p><strong><br></strong>As a Solutions Architect, you will ",
       "travel_percent": null,
@@ -8254,15 +8287,15 @@
       }
     },
     {
-      "id": "Databricks:8951419002",
-      "source_id": "8951419002",
+      "id": "Databricks:8502991002",
+      "source_id": "8502991002",
       "company": "Databricks",
       "title": "Solutions Architect - Games ",
       "locations": [
-        "Washington"
+        "West Coast - United States"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002",
       "posted_at": "2026-12-21T03:51:05-05:00",
       "description_excerpt": "<p>FEQ227R170</p> <p data-pm-slice=\"1 1 []\"><strong>IMPORTANT – PLEASE READ BEFORE APPLYING</strong></p> <p>This role requires prior professional experience in the gaming industry. At this time, we are only considering candidates with demonstrated experience in Games/Gaming. Applications without relevant gaming industry experience will not be considered.</p> <p><strong><br></strong>As a Solutions Architect, you will ",
       "travel_percent": null,
@@ -8353,17 +8386,17 @@
       }
     },
     {
-      "id": "Databricks:8661758002",
-      "source_id": "8661758002",
+      "id": "Databricks:6545547002",
+      "source_id": "6545547002",
       "company": "Databricks",
       "title": "Solutions Architect - Manufacturing",
       "locations": [
-        "Remote - Illinois; Remote - Michigan; Remote - New York"
+        "Chicago, Illinois"
       ],
-      "remote": true,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8661758002",
-      "posted_at": "2026-12-21T04:01:18-05:00",
-      "description_excerpt": "<p data-renderer-start-pos=\"1648\">FEQ427R286</p> <p>We are looking for experienced pre-sales professionals with a proven track record of helping large enterprises become more data-driven. Working with the Enterprise Account Executive (AE), the Solutions Architect defines and directs the technical strategy for our largest and important accounts, leading to more widespread use of our products and wider and deeper adopt",
+      "remote": false,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6545547002",
+      "posted_at": "2026-12-14T13:07:58-05:00",
+      "description_excerpt": "<p><span style=\"font-weight: 400;\">Location: Chicago, IL | Minneapolis, MN&nbsp;</span></p> <p><span style=\"font-weight: 400;\">While candidates in the listed locations are encouraged for this role, we are open to remote candidates in other locations in various cities around the Central US.</span></p> <p><strong>Mission</strong></p> <p><span style=\"font-weight: 400;\">We are looking for experienced pre-sales profession",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -8386,17 +8419,17 @@
       }
     },
     {
-      "id": "Databricks:6545547002",
-      "source_id": "6545547002",
+      "id": "Databricks:8661758002",
+      "source_id": "8661758002",
       "company": "Databricks",
       "title": "Solutions Architect - Manufacturing",
       "locations": [
-        "Chicago, Illinois"
+        "Remote - Illinois; Remote - Michigan; Remote - New York"
       ],
-      "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6545547002",
-      "posted_at": "2026-12-14T13:07:58-05:00",
-      "description_excerpt": "<p><span style=\"font-weight: 400;\">Location: Chicago, IL | Minneapolis, MN&nbsp;</span></p> <p><span style=\"font-weight: 400;\">While candidates in the listed locations are encouraged for this role, we are open to remote candidates in other locations in various cities around the Central US.</span></p> <p><strong>Mission</strong></p> <p><span style=\"font-weight: 400;\">We are looking for experienced pre-sales profession",
+      "remote": true,
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8661758002",
+      "posted_at": "2026-12-21T04:01:18-05:00",
+      "description_excerpt": "<p data-renderer-start-pos=\"1648\">FEQ427R286</p> <p>We are looking for experienced pre-sales professionals with a proven track record of helping large enterprises become more data-driven. Working with the Enterprise Account Executive (AE), the Solutions Architect defines and directs the technical strategy for our largest and important accounts, leading to more widespread use of our products and wider and deeper adopt",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -8518,17 +8551,17 @@
       }
     },
     {
-      "id": "Databricks:8632383002",
-      "source_id": "8632383002",
+      "id": "Databricks:8785045002",
+      "source_id": "8785045002",
       "company": "Databricks",
       "title": "Sr. Solutions Architect",
       "locations": [
-        "Northeast - United States"
+        "Auckland, New Zealand"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002",
-      "posted_at": "2026-12-21T03:58:44-05:00",
-      "description_excerpt": "<p>Locations:&nbsp; NY, NJ, OH, MI, IN</p> <p>REQ ID - FEQ327R608</p> <p><strong>Mission</strong></p> <p>We are looking for experienced pre-sales professionals who have a successful track record helping large enterprises become more data-driven. Working with the Enterprise Account Executive (AE), the Enterprise SA defines and directs the technical strategy for our largest and important accounts, leading to more wides",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002",
+      "posted_at": "2026-12-21T04:07:29-05:00",
+      "description_excerpt": "<div id=\"message-list_1788840191.877329\" class=\"c-virtual_list__item\" data-feat=\"message\" data-qa=\"virtual-list-item\" data-item-key=\"1788840191.877329\"> <div class=\"c-message_kit__background c-message_kit__background--hovered p-message_pane_message__message c-message_kit__message\" data-qa=\"message_container\" data-qa-unprocessed=\"false\" data-qa-placeholder=\"false\" data-msg-ts=\"1788840191.877329\" data-msg-channel-id=\"C",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -8551,17 +8584,17 @@
       }
     },
     {
-      "id": "Databricks:8785045002",
-      "source_id": "8785045002",
+      "id": "Databricks:8632383002",
+      "source_id": "8632383002",
       "company": "Databricks",
       "title": "Sr. Solutions Architect",
       "locations": [
-        "Auckland, New Zealand"
+        "Northeast - United States"
       ],
       "remote": false,
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002",
-      "posted_at": "2026-12-21T04:07:29-05:00",
-      "description_excerpt": "<div id=\"message-list_1788840191.877329\" class=\"c-virtual_list__item\" data-feat=\"message\" data-qa=\"virtual-list-item\" data-item-key=\"1788840191.877329\"> <div class=\"c-message_kit__background c-message_kit__background--hovered p-message_pane_message__message c-message_kit__message\" data-qa=\"message_container\" data-qa-unprocessed=\"false\" data-qa-placeholder=\"false\" data-msg-ts=\"1788840191.877329\" data-msg-channel-id=\"C",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002",
+      "posted_at": "2026-12-21T03:58:44-05:00",
+      "description_excerpt": "<p>Locations:&nbsp; NY, NJ, OH, MI, IN</p> <p>REQ ID - FEQ327R608</p> <p><strong>Mission</strong></p> <p>We are looking for experienced pre-sales professionals who have a successful track record helping large enterprises become more data-driven. Working with the Enterprise Account Executive (AE), the Enterprise SA defines and directs the technical strategy for our largest and important accounts, leading to more wides",
       "travel_percent": null,
       "compensation": null,
       "visa_status": "unknown",
@@ -8732,39 +8765,6 @@
       "visa_status": "unknown",
       "visa_evidence": "No explicit visa language found in the official listing.",
       "source": "ashby",
-      "source_status": "official",
-      "stale": false,
-      "score": {
-        "total": 38,
-        "breakdown": {
-          "role_blend": 12,
-          "travel": 6,
-          "compensation": 6,
-          "visa": 5,
-          "skill_seniority": 7,
-          "freshness_source": 2
-        },
-        "hard_reject": false,
-        "compensation_status": "needs_validation"
-      }
-    },
-    {
-      "id": "Salesforce:/job/Switzerland---Zurich/Sr-Solution-Engineer---Service-Cloud_JR372731",
-      "source_id": "/job/Switzerland---Zurich/Sr-Solution-Engineer---Service-Cloud_JR372731",
-      "company": "Salesforce",
-      "title": "Sr. Solution Engineer - Service Cloud",
-      "locations": [
-        "2 Locations"
-      ],
-      "remote": false,
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Switzerland---Zurich/Sr-Solution-Engineer---Service-Cloud_JR372731",
-      "posted_at": null,
-      "description_excerpt": "",
-      "travel_percent": null,
-      "compensation": null,
-      "visa_status": "unknown",
-      "visa_evidence": "No explicit visa language found in the official listing.",
-      "source": "workday",
       "source_status": "official",
       "stale": false,
       "score": {
