@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:44:28Z",
+  "generated_at": "2026-12-23T12:22:08Z",
   "job_count": 266,
   "sources_ok": [
     "Databricks",
@@ -7,17 +7,17 @@
     "Anthropic",
     "Celonis",
     "Salesforce",
+    "NVIDIA",
     "Aircall"
   ],
   "sources_failed": [
-    "Google Cloud",
-    "NVIDIA"
+    "Google Cloud"
   ],
   "sources": [
     {
       "company": "Databricks",
       "status": "ok",
-      "jobs": 164
+      "jobs": 163
     },
     {
       "company": "OpenAI",
@@ -27,7 +27,7 @@
     {
       "company": "Anthropic",
       "status": "ok",
-      "jobs": 36
+      "jobs": 37
     },
     {
       "company": "Celonis",
@@ -43,13 +43,12 @@
     {
       "company": "Salesforce",
       "status": "ok",
-      "jobs": 1
+      "jobs": 0
     },
     {
       "company": "NVIDIA",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "jobs_preserved": 1
+      "status": "ok",
+      "jobs": 2
     },
     {
       "company": "Aircall",
