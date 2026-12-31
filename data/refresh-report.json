@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T12:53:24Z",
-  "job_count": 246,
+  "generated_at": "2026-12-31T13:10:39Z",
+  "job_count": 245,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -43,7 +43,7 @@
     {
       "company": "Salesforce",
       "status": "ok",
-      "jobs": 2
+      "jobs": 1
     },
     {
       "company": "NVIDIA",
