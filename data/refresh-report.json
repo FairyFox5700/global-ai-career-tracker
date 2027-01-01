@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T13:10:39Z",
-  "job_count": 245,
+  "generated_at": "2027-01-01T13:42:46Z",
+  "job_count": 243,
   "sources_ok": [
     "Databricks",
     "OpenAI",
     "Anthropic",
     "Celonis",
     "Salesforce",
+    "NVIDIA",
     "Aircall"
   ],
   "sources_failed": [
-    "Google Cloud",
-    "NVIDIA"
+    "Google Cloud"
   ],
   "sources": [
     {
@@ -47,9 +47,8 @@
     },
     {
       "company": "NVIDIA",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "jobs_preserved": 2
+      "status": "ok",
+      "jobs": 0
     },
     {
       "company": "Aircall",
